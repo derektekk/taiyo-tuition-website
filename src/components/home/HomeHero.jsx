@@ -5,6 +5,7 @@ import MediaImage from "../MediaImage";
 import TextLink from "../TextLink";
 import HeroRotatingLine from "./HeroRotatingLine";
 import HeroWave from "./HeroWave";
+import HomeEnrolBanner from "./HomeEnrolBanner";
 import AnimatedButton from "../AnimatedButton";
 import HomeSection from "./HomeSection";
 
@@ -29,7 +30,8 @@ const HomeHero = () => {
             }
         >
             <div className="relative z-10 flex flex-col items-center">
-                <div className="flex w-full max-w-[40rem] flex-col items-center gap-5 text-center">
+                <HomeEnrolBanner />
+                <div className="mt-10 flex w-full max-w-[40rem] flex-col items-center gap-5 text-center">
                     <p className="eyebrow inline-flex w-fit items-center gap-1.5 rounded-full bg-primary px-3 py-1 pr-2.5 text-tertiary">
                         Private group tutoring
                         <UsersRound
