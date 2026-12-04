@@ -81,8 +81,8 @@ const roster = [
         name: "Emma Le",
         role: "English tutor",
         subjects: ["English"],
-        qualifications: ["ATAR 98.95", "English 46"],
-        bio: "Scored a 98.95 ATAR and a 46 in English.",
+        qualifications: ["ATAR 98.95", "English 47"],
+        bio: "Scored a 98.95 ATAR and a 47 in English.",
         image: emmaLe,
     },
     {
